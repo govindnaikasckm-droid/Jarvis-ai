@@ -1,0 +1,142 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at center,
+    #123b60 0%, #061323 48%, #020711 100%);
+  color: #d9f5ff;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  max-width: 500px;
+  min-height: 100vh;
+  margin: auto;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+header {
+  text-align: center;
+}
+
+h1 {
+  color: #50cfff;
+  font-size: 30px;
+  letter-spacing: 7px;
+  text-shadow: 0 0 18px #168dff;
+  margin-bottom: 8px;
+}
+
+header p {
+  color: #759bb7;
+  font-size: 10px;
+  letter-spacing: 4px;
+}
+
+.reactor {
+  width: 195px;
+  height: 195px;
+  margin: 55px 0 25px;
+  border: 2px solid #35bfff;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 0 25px #078bff,
+    inset 0 0 30px #078bff;
+  animation: pulse 3s infinite;
+}
+
+.core {
+  width: 140px;
+  height: 140px;
+  border: 2px solid #7ae2ff;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 75px;
+  color: #b9f4ff;
+  background: #0a3152;
+}
+
+@keyframes pulse {
+  50% {
+    box-shadow: 0 0 45px #078bff,
+      inset 0 0 45px #078bff;
+  }
+}
+
+#status {
+  color: #55d7ff;
+  font-size: 13px;
+  letter-spacing: 3px;
+}
+
+.panel {
+  width: 100%;
+  min-height: 135px;
+  margin: 28px 0;
+  padding: 20px;
+  border: 1px solid #17486a;
+  border-radius: 14px;
+  background: #0a1c30;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.label {
+  color: #55d7ff;
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.controls {
+  width: 100%;
+  margin-top: auto;
+}
+
+input {
+  width: 100%;
+  padding: 16px;
+  border: 1px solid #28749b;
+  border-radius: 10px;
+  background: #091a2a;
+  color: white;
+  font-size: 16px;
+}
+
+.buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+button {
+  flex: 1;
+  padding: 15px 8px;
+  border: 1px solid #36bfff;
+  border-radius: 10px;
+  background: #103c60;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+button:active {
+  background: #1676a5;
+}
+
+footer {
+  margin-top: 35px;
+  color: #58748c;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
